@@ -5,18 +5,18 @@
 
 <p align="center">
   <a href="https://github.com/eyasir329">
-    <img alt="Typing roles" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%7C+React+%E2%80%A2+Next.js+%E2%80%A2+Node.js;ICPC+2025+Asia+Dhaka+Regionalist;1000%2B+problems+solved+across+online+judges;Building+AI-integrated+web+platforms;Open+to+Junior+Software+Engineering+roles+%F0%9F%9A%80" />
+    <img alt="Typing roles" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%7C+React+%E2%80%A2+Next.js+%E2%80%A2+Node.js;ICPC+2025+Asia+Dhaka+Regionalist;1000%2B+problems+solved+across+online+judges;Building+SocraticStep%2C+an+AI+learning+platform;Open+to+Software+Engineering+roles+%F0%9F%9A%80" />
   </a>
 </p>
 
 <p align="center">
   <img alt="Open to work" src="https://img.shields.io/badge/Status-Open%20to%20Work-22c55e?style=for-the-badge&labelColor=0d1117" />
-  <img alt="Location" src="https://img.shields.io/badge/Based%20in-Bangladesh%20%F0%9F%87%A7%F0%9F%87%A9-1e3a8a?style=for-the-badge&labelColor=0d1117" />
+  <img alt="Location" src="https://img.shields.io/badge/Based%20in-Jamalpur%2C%20Bangladesh%20%F0%9F%87%A7%F0%9F%87%A9-1e3a8a?style=for-the-badge&labelColor=0d1117" />
   <img alt="Remote friendly" src="https://img.shields.io/badge/Remote-Friendly-06b6d4?style=for-the-badge&labelColor=0d1117" />
 </p>
 
 <p align="center">
-  <a href="https://www.eyasir329.com/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-eyasir329.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://socraticstep.com"><img alt="SocraticStep" src="https://img.shields.io/badge/SocraticStep-socraticstep.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/eyasir329/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-eyasir329-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" /></a>
   <a href="mailto:eyasir329@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-eyasir329%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://codeforces.com/profile/eyasir329"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-eyasir329-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
@@ -27,21 +27,23 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Science & Engineering graduate** from Netrokona University and a **full-stack developer** who builds production-grade web apps with **React, Next.js, Node.js, TypeScript and PostgreSQL**. I care about role-based, secure and AI-integrated systems, and I've solved **1000+ algorithmic problems** on my way to the **ICPC Asia Dhaka Regional**.
+I'm a **software engineer** and **Computer Science & Engineering graduate** from Netrokona University. I build and deploy full-stack web applications with **React, Next.js, Node.js, TypeScript and PostgreSQL**. I was lead developer of my university programming club's platform, and I'm now building **[SocraticStep](https://socraticstep.com)**, an early-stage EdTech startup. I've solved **1000+ programming problems** and competed at the **ICPC Asia Dhaka Regional**.
 
 ```ts
 const eyasir = {
-  role: "Full-Stack Developer · Software Engineer",
-  education: "B.Sc. in CSE — Netrokona University (2022 – 2026)",
-  location: "Netrokona, Bangladesh 🇧🇩",
+  role: "Software Engineer · Full-Stack Developer",
+  education: "B.Sc. in CSE, Netrokona University (2022 – 2026), CGPA 3.52/4.00",
+  location: "Jamalpur, Bangladesh 🇧🇩",
   stack: {
     frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-    backend: ["Node.js", "Express.js", "Supabase", "REST APIs", "OAuth 2.0"],
-    databases: ["PostgreSQL", "MySQL", "MongoDB"],
+    backend: ["Node.js", "Express.js", "FastAPI", "REST APIs", "OAuth 2.0", "JWT"],
+    databases: ["PostgreSQL", "Supabase", "MySQL", "MongoDB"],
+    ai: ["LLM integration", "AI agents", "MCP", "PyTorch"],
     devops: ["Docker", "Linux", "GitHub Actions", "Vercel", "CI/CD"],
+    testing: ["Playwright", "Vitest", "pytest"],
   },
-  problemSolving: { solved: "1000+", icpc: "Asia Dhaka Regional 2025 — Divisional Champion" },
-  currentlyBuilding: "Joborx — an AI-powered job-hunting assistant",
+  problemSolving: { solved: "1000+", icpc: "Mymensingh Divisional Champion" },
+  currentlyBuilding: "SocraticStep, an AI-powered self-learning platform",
   lookingFor: ["Software Engineering", "DevOps & Cloud", "QA", "AI/ML Engineering"],
 };
 ```
@@ -52,7 +54,7 @@ const eyasir = {
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img alt="Languages" src="https://skillicons.dev/icons?i=cpp,c,java,py,js,ts&theme=dark" />
+    <img alt="Languages" src="https://skillicons.dev/icons?i=ts,js,py,cpp,c,java,php&theme=dark" />
   </a>
   <br />
   <a href="https://skillicons.dev">
@@ -60,16 +62,16 @@ const eyasir = {
   </a>
   <br />
   <a href="https://skillicons.dev">
-    <img alt="Backend and databases" src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres,mysql,mongodb&theme=dark" />
+    <img alt="Backend and databases" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,postgres,mysql,mongodb&theme=dark" />
   </a>
   <br />
   <a href="https://skillicons.dev">
-    <img alt="Tools and DevOps" src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vercel&theme=dark" />
+    <img alt="Tools and DevOps" src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vercel,pytorch&theme=dark" />
   </a>
 </p>
 
 <p align="center">
-  <sub><b>Concepts:</b> Data Structures &amp; Algorithms • OOP • System Design • Database Design • Authentication &amp; Authorization • LLM Integration</sub>
+  <sub><b>Concepts:</b> Data Structures &amp; Algorithms • OOP • System Design • Database Design • Authentication &amp; Authorization • LLM Integration • AI Agents • MCP</sub>
 </p>
 
 ---
@@ -80,11 +82,12 @@ const eyasir = {
   <tr>
     <td width="50%" valign="top">
       <h3>🏛️ <a href="https://github.com/eyasir329/NEUPC">NEUPC</a></h3>
-      <p><b>Full-stack club management platform</b></p>
+      <p><b>University programming club platform</b> · Lead developer · Feb 2026 – Oct 2026</p>
       <ul>
-        <li>Role-based, multi-tenant platform for students, mentors &amp; admins with <b>database-level access control</b>.</li>
-        <li>Competitive programming tracker integrating <b>dozens of online judges</b>, plus a custom <b>browser extension</b> for automatic submission &amp; rating sync.</li>
-        <li><b>AI-assisted</b> solution analysis with provider fallback, real-time chat, forums and secure sign-in; <b>deployed to production</b>.</li>
+        <li><b>Six user roles</b> and 90+ role-specific pages, secured with PostgreSQL <b>Row-Level Security</b>.</li>
+        <li>Tracker and <b>browser extension</b> that sync submissions, ratings and contests from <b>41+ online judges</b>.</li>
+        <li><b>AI coding assistant</b> that switches providers when one fails and gives hints instead of full answers.</li>
+        <li>Bootcamp system, real-time chat, discussion forum, mentorship tools, and Google Calendar and Todoist sync.</li>
       </ul>
       <p>
         <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
@@ -95,19 +98,20 @@ const eyasir = {
       <a href="https://github.com/eyasir329/NEUPC"><img alt="View NEUPC repository" src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 Joborx <sub><img alt="In progress" src="https://img.shields.io/badge/in%20progress-f59e0b?style=flat-square" /></sub></h3>
-      <p><b>AI-powered job-hunting assistant</b></p>
+      <h3>🎓 <a href="https://socraticstep.com">SocraticStep</a> <sub><img alt="In development" src="https://img.shields.io/badge/in%20development-f59e0b?style=flat-square" /></sub></h3>
+      <p><b>AI-powered self-learning platform (EdTech startup)</b> · Founder · Dec 2026 – Present</p>
       <ul>
-        <li><b>AI job-matching engine</b> that reads resumes, scores listings for fit and explains each score in plain language.</li>
-        <li>Automated <b>research agent</b> that browses company websites to prepare interview-prep summaries on demand.</li>
-        <li>Built to stay up when an AI provider fails, with a <b>bilingual (English / Bengali)</b> interface.</li>
+        <li><b>866 subjects in 23 fields</b>, with lessons in English and Bangla. An early version is online.</li>
+        <li>Lessons adapt to the learner's level, <b>check answers</b> with code and a second AI model, and schedule spaced review.</li>
+        <li>Supporting products include <a href="https://joborx.socraticstep.com">Joborx</a> (job search), <a href="https://airdesk.socraticstep.com">Airdesk</a> (social media planning) and <a href="https://parseora.socraticstep.com">Parseora</a> (document conversion).</li>
       </ul>
       <p>
         <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
         <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
         <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-        <img alt="LLM" src="https://img.shields.io/badge/LLM%20Agents-10B981?style=flat-square&logo=openaigym&logoColor=white" />
       </p>
+      <a href="https://socraticstep.com"><img alt="Visit SocraticStep" src="https://img.shields.io/badge/Visit%20Site-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
     </td>
   </tr>
 </table>
@@ -116,13 +120,24 @@ const eyasir = {
 <summary><b>📂 More projects (click to expand)</b></summary>
 <br />
 
-| Project | What it does | Tech |
-| :-- | :-- | :-- |
-| 🧳 [**Tourmate**](https://github.com/eyasir329/tourmate) | Tour &amp; hotel booking platform with role-based dashboards | React · Express · MySQL |
-| 🎓 [**Eduflow329**](https://github.com/eyasir329/eduflow329) | Academic management system with role-based access | React · Express · MySQL |
-| 🚗 [**Surveillance Car**](https://github.com/eyasir329/surveillanceCar_using_esp32) | Wireless camera vehicle with real-time video monitoring | C++ · ESP32 |
+| Project | What it does | Tech | Year |
+| :-- | :-- | :-- | :-: |
+| 🔬 [**Profile System**](https://github.com/eyasir329/profile_system) | Research lab member register with three roles, invitation-only sign-up and two-factor authentication | PHP · MariaDB · Tailwind CSS · Docker | 2026 |
+| 🚗 [**Surveillance Car**](https://github.com/eyasir329/surveillanceCar_using_esp32) | Wi-Fi camera car driven from a web dashboard, with a safety stop and a simulator | ESP32 · C++ · Node.js · Python | 2024 – 2025 |
+| 🔒 [**contest_env**](https://github.com/eyasir329/contest_env) | Limits contest lab PCs to approved sites; maintained for NEUPC and based on [MDPC](https://github.com/ShazidMashrafi/MDPC) | Bash · Linux · Squid · nftables | 2025 |
+| 🧳 [**Tourmate**](https://github.com/eyasir329/tourmate) | Course-inspired hotel booking site with Google sign-in and reservations | Next.js · Supabase · Auth.js | 2024 |
+| 🏫 [**Eduflow329**](https://github.com/eyasir329/eduflow329) | School management system with role-based access | React · Express · MySQL | 2023 – 2024 |
 
 </details>
+
+---
+
+## 🔬 Research
+
+**DOP-Net: detecting driver fatigue from wearable EEG** (B.Sc. thesis, 2026)
+
+- Designed a compact deep learning model in PyTorch and tested it on **84 subjects** from three public datasets.
+- Reached **62.2% balanced accuracy** on unseen subjects, compared with **58.6%** for the EEGNet baseline.
 
 ---
 
@@ -135,11 +150,13 @@ const eyasir = {
   <a href="https://codeforces.com/profile/eyasir329"><img alt="Codeforces max rating" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Deyasir329&query=%24.result%5B0%5D.maxRating&label=Codeforces%20Max%20Rating&logo=codeforces&logoColor=white&style=for-the-badge&color=1F8ACB&labelColor=0d1117" /></a>
 </p>
 
-| 📅 Year | 🏁 Contest | 🎯 Result |
+| 📅 Date | 🏁 Contest | 🎯 Result |
 | :-: | :-- | :-- |
-| 2025 | **ICPC Asia Dhaka Regional** (BUBT) | **112th overall** out of 300+ teams • 🥇 **Mymensingh Divisional Champion** |
-| 2025 – 26 | **MU, NSUCEC & BUET** Inter-University Programming Contests | Ranked **40th – 75th** |
-| Onsite | **UU, DUET, UIU, KUET, IUT** IUPCs + more | Competed onsite in **7+ national contests** |
+| Dec 2025 | **ICPC Asia Dhaka Regional 2025** | **112th** of 300+ teams • 🥇 **Mymensingh Divisional Champion** |
+| Jun 2026 | NSUCEC Cybernauts Inter-University Programming Contest | **64th** |
+| Feb 2026 | BUET Inter-University Programming Contest | **75th** |
+| Nov 2025 | MU Inter-University Programming Contest | **40th** |
+| 2024 – 2026 | All onsite team contests | **10** contests |
 
 <p align="center"><b>Find me on the judges 👇</b></p>
 
@@ -161,7 +178,7 @@ const eyasir = {
 
 - Designed a **competitive programming syllabus** and ran practice contests and training sessions for club members.
 - Founded the club's **Discord community** to keep discussions, resources and contest announcements in one place.
-- Built and maintained the **[NEUPC platform](https://github.com/eyasir329/NEUPC)** to track members' progress and support fellow programmers.
+- Led development of the club's web platform, **[NEUPC](https://github.com/eyasir329/NEUPC)**.
 
 <details>
 <summary><b>🎓 Education &amp; 📜 Certifications (click to expand)</b></summary>
@@ -169,11 +186,13 @@ const eyasir = {
 
 | | Details | Period |
 | :-: | :-- | :-: |
-| 🎓 | **B.Sc. in Computer Science &amp; Engineering**, Netrokona University | 2022 – 2026 |
+| 🎓 | **B.Sc. in Computer Science &amp; Engineering**, Netrokona University (CGPA 3.52 / 4.00) | 2022 – 2026 |
 | 📘 | **HSC**, Govt. Ashek Mahmud College (GPA 5.00 / 5.00) | 2019 – 2020 |
 | 📗 | **SSC**, Jamalpur Zilla School (GPA 5.00 / 5.00) | 2017 – 2018 |
+| 🧠 | **[Claude Code in Action](https://academy.claude.com/verify/82a9f0f8d8e42a89e6a57a320f39f3b9)**, Anthropic Academy | 2026 |
+| 🧠 | **[Claude Code 101](https://academy.claude.com/verify/04de0da24edfe196b13a6aeb4c0c855e)**, Anthropic Academy | 2026 |
 | 🤖 | **AI/ML Expert**, Phitron (Batch 01): supervised/unsupervised learning, deep learning, applied AI projects | 2025 |
-| 🌐 | **Responsive Web Design**, Creative IT Institute, Dhaka: HTML5, CSS3, JavaScript, jQuery | 2021 |
+| 🌐 | **[Responsive Web Design](https://certificate.citsmp.com/?certificate_id=ESRWD+21050529)**, Creative IT Institute, Dhaka: HTML5, CSS3, JavaScript, jQuery | 2021 |
 
 </details>
 
@@ -215,7 +234,7 @@ const eyasir = {
 ## 🤝 Let's Work Together
 
 <p align="center">
-  I'm looking for <b>Junior Software Engineer / Full-Stack Developer</b> roles, and I'm also open to <b>DevOps &amp; Cloud</b>, <b>QA</b> and <b>AI/ML Engineering</b> positions.<br />
+  I'm looking for <b>Software Engineer</b> roles, including internships, and I'm also open to <b>DevOps &amp; Cloud</b>, <b>QA</b> and <b>AI/ML Engineering</b> positions.<br />
   If you're hiring, or you'd like to build something together, I'd love to hear from you.
 </p>
 
