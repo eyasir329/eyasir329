@@ -34,8 +34,6 @@ Built with Next.js, TypeScript and Supabase. [Try the early version](https://soc
 
 ### [Surveillance Car](https://github.com/eyasir329/surveillanceCar_using_esp32)
 
-<img src="assets/surveillance-car.jpg" width="260" align="right" alt="The finished car: a four-wheel chassis with lit headlights, an ESP32 camera on a pan-tilt mount and a large antenna">
-
 A Wi-Fi car with a camera that you drive from a web page.
 
 - Live video, steering and a camera that pans and tilts
@@ -44,27 +42,23 @@ A Wi-Fi car with a camera that you drive from a web page.
 
 Built with ESP32, C++, Node.js, Python and Docker. [Read the code](https://github.com/eyasir329/surveillanceCar_using_esp32).
 
-<br clear="right">
+<img src="assets/surveillance-car.jpg" width="360" alt="The finished car: a four-wheel chassis with lit headlights, an ESP32 camera on a pan-tilt mount and a large antenna">
 
 ### More projects
 
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| [Profile System](https://github.com/eyasir329/profile_system) | Member register for a research lab, with two-factor sign-in | PHP, MariaDB, Docker |
-| [contest_env](https://github.com/eyasir329/contest_env) | Limits lab computers to approved contest sites. Maintained for NEUPC, based on [MDPC](https://github.com/ShazidMashrafi/MDPC) | Bash, Linux, Squid |
-| [Tourmate](https://github.com/eyasir329/tourmate) | Hotel booking site, inspired by a course | Next.js, Supabase |
-| [Eduflow329](https://github.com/eyasir329/eduflow329) | School management system | React, Express, MySQL |
+- **[Profile System](https://github.com/eyasir329/profile_system)** is a member register for a research lab, with two-factor sign-in. PHP, MariaDB and Docker.
+- **[contest_env](https://github.com/eyasir329/contest_env)** limits lab computers to approved contest sites. I maintain it for NEUPC, based on [MDPC](https://github.com/ShazidMashrafi/MDPC). Bash, Linux and Squid.
+- **[Tourmate](https://github.com/eyasir329/tourmate)** is a hotel booking site, inspired by a course. Next.js and Supabase.
+- **[Eduflow329](https://github.com/eyasir329/eduflow329)** is a school management system. React, Express and MySQL.
 
 ## Skills
 
-| | |
-| :-- | :-- |
-| **Languages** | TypeScript, JavaScript, Python, C++, C, Java, PHP, SQL |
-| **Frontend** | React, Next.js, Tailwind CSS, Bootstrap |
-| **Backend** | Node.js, Express.js, FastAPI, REST APIs, OAuth 2.0 |
-| **Data** | PostgreSQL, Supabase, MySQL, MongoDB |
-| **AI** | LLM integration, AI agents, MCP, PyTorch |
-| **Delivery** | Docker, Linux, GitHub Actions, Vercel, Playwright, Vitest, pytest |
+- **Languages:** TypeScript, JavaScript, Python, C++, C, Java, PHP, SQL
+- **Frontend:** React, Next.js, Tailwind CSS, Bootstrap
+- **Backend:** Node.js, Express.js, FastAPI, REST APIs, OAuth 2.0
+- **Data:** PostgreSQL, Supabase, MySQL, MongoDB
+- **AI:** LLM integration, AI agents, MCP, PyTorch
+- **Delivery:** Docker, Linux, GitHub Actions, Vercel, Playwright, Vitest, pytest
 
 ## Contests and club
 
@@ -78,7 +72,11 @@ As **Programming Secretary** of the Netrokona University Programming Club (Augus
 
 **DOP-Net**, my B.Sc. thesis, detects driver fatigue from wearable EEG sensors. On people the model had never seen, it reached 62.2% balanced accuracy, compared with 58.6% for the standard EEGNet model. I tested it on 84 people from three public datasets.
 
-| | |
-| :-- | :-- |
-| **B.Sc. in Computer Science and Engineering** | Netrokona University, 2022 to 2026, CGPA 3.52 of 4.00 |
-| **Certificates** | [Claude Code in Action](https://academy.claude.com/verify/82a9f0f8d8e42a89e6a57a320f39f3b9) and [Claude Code 101](https://academy.claude.com/verify/04de0da24edfe196b13a6aeb4c0c855e), 2026<br>AI/ML Expert, Phitron, 2025<br>[Responsive Web Design](https://certificate.citsmp.com/?certificate_id=ESRWD+21050529), Creative IT Institute, 2021 |
+**B.Sc. in Computer Science and Engineering**, Netrokona University, 2022 to 2026, CGPA 3.52 of 4.00.
+
+Certificates:
+
+- [Claude Code in Action](https://academy.claude.com/verify/82a9f0f8d8e42a89e6a57a320f39f3b9), Anthropic Academy, 2026
+- [Claude Code 101](https://academy.claude.com/verify/04de0da24edfe196b13a6aeb4c0c855e), Anthropic Academy, 2026
+- AI/ML Expert, Phitron, 2025
+- [Responsive Web Design](https://certificate.citsmp.com/?certificate_id=ESRWD+21050529), Creative IT Institute, 2021
