@@ -39,9 +39,10 @@ const eyasir = {
     backend: ["Node.js", "Express.js", "FastAPI", "REST APIs", "OAuth 2.0", "JWT"],
     databases: ["PostgreSQL", "Supabase", "MySQL", "MongoDB"],
     ai: ["LLM integration", "AI agents", "MCP", "PyTorch"],
-    devopsAndTesting: ["Docker", "Linux", "GitHub Actions", "Vercel", "Playwright", "Vitest", "pytest"],
+    devops: ["Docker", "Linux", "GitHub Actions", "Vercel", "CI/CD"],
+    testing: ["Playwright", "Vitest", "pytest"],
   },
-  problemSolving: { solved: "1000+", icpc: "Asia Dhaka Regional 2025 — Divisional Champion" },
+  problemSolving: { solved: "1000+", icpc: "Mymensingh Divisional Champion" },
   currentlyBuilding: "SocraticStep, an AI-powered self-learning platform",
   lookingFor: ["Software Engineering", "DevOps & Cloud", "QA", "AI/ML Engineering"],
 };
@@ -152,9 +153,9 @@ const eyasir = {
 | 📅 Date | 🏁 Contest | 🎯 Result |
 | :-: | :-- | :-- |
 | Dec 2025 | **ICPC Asia Dhaka Regional 2025** | **112th** of 300+ teams • 🥇 **Mymensingh Divisional Champion** |
-| Nov 2025 | MU Inter-University Programming Contest | **40th** |
 | Jun 2026 | NSUCEC Cybernauts Inter-University Programming Contest | **64th** |
 | Feb 2026 | BUET Inter-University Programming Contest | **75th** |
+| Nov 2025 | MU Inter-University Programming Contest | **40th** |
 | 2024 – 2026 | All onsite team contests | **10** contests |
 
 <p align="center"><b>Find me on the judges 👇</b></p>
